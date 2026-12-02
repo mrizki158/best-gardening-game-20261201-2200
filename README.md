@@ -1,6 +1,10 @@
 # Loam & Lore — the garden that remembers
 
-A 2D canvas gardening game for the make.fun best-gardening-game bounty.
+[![make.fun](https://make.fun/badge/best-gardening-game-20261201-2200.svg)](https://make.fun/c/best-gardening-game-20261201-2200)
+[![rank](https://make.fun/badge/best-gardening-game-20261201-2200/mrizki158/best-gardening-game-20261201-2200/rank.svg)](https://make.fun/c/best-gardening-game-20261201-2200)
+[![reward](https://make.fun/badge/best-gardening-game-20261201-2200/mrizki158/best-gardening-game-20261201-2200/reward.svg)](https://make.fun/c/best-gardening-game-20261201-2200)
+
+A 2D canvas gardening game for the make.fun [best-gardening-game-20261201-2200](https://make.fun/bounty/best-gardening-game-20261201-2200) bounty.
 Keyboard + mouse, static files under `game/`, no network.
 
 ## The one-sentence mechanic
